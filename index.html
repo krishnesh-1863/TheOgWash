@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry Services</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjoIZB31-Yxzhqy7xekP5JFGFa7-7mrt5rxg&s" alt="">
+            </div>
+            <div class="main-nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="username">
+                <h4>TheOgWash</h4>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero-section">
+            <div class="container1">
+                <div class="left">
+                    <div class="hero-text">
+                        <h1>Revitalise Your <br>Clothes with Expert</h1>
+                        <h1 class="special">Laundry Services!</h1>
+                        <p>From premium dry cleaning to swift wash and fold, we <br>deliver care and convenience. Schedule a pickup and <br> rediscover the freshness of your clothes today!</p>
+                    </div>
+                    <div class="hero-buttons">
+                        <p><a href="#cart">Book a Service today!</a></p>
+                    </div>
+                </div>
+                <div class="right">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOAnRpE3UktfQ1_MNpiDFT-Q7izkTeuRzmXg&s" alt="">
+                </div>
+            </div>
+            <div class="container" style="background-color: rgb(19, 211, 240);" >
+            <div class="achi">
+                <h1>Our Achievements</h1>
+            </div>
+            <div class="main-nav">
+                <ul>
+                    <li><h1>15+</h1> <p>Laundry Services</p></li>
+                    <li><h1>240+</h1> <p>Happy Customers</p></li>
+                    <li><h1>2+ Yrs</h1> <p>Experience</li>
+                    
+                </ul>
+            </div>
+        </div>
+        </section>
+        <section class="cart-section" id="cart">
+            <div class="container2">
+                <div class="services">
+                    <h2>Our Services</h2>
+                    <p>Click on the add to cart button to add the services to your cart</p>
+                    <br>
+                    <hr>
+                    <div class="service-item">
+                        <span>🧼 Dry Cleaning <b>:  ₹200.00</b></span>
+                        <button  onclick="addItem(this,'Dry Cleaning', 200)">Add Item (+)</button>
+
+                    </div>
+                    <div class="service-item">
+                        <span>🧺 Wash and fold <b>:  ₹100.00</b></span>
+                        <button  onclick="addItem(this,'Wash and fold', 100)">Add Item (+)</button>
+                    </div>
+                    <div class="service-item">
+                        <span>🔥 Ironing <b>:  ₹30.00</b></span>
+                        <button  onclick="addItem(this,'Ironing', 30)">Add Item (+)</button>
+                    </div>
+                    <div class="service-item">
+                        <span>💥 Stain Removal <b>:  ₹500.00</b></span>
+                        <button onclick="addItem(this,'Stain Removal', 500)">Add Item (+)</button>
+                    </div>
+                    <div class="service-item">
+                        <span>👜 Leather and swede Cleaning <b>:  ₹999.00</b></span>
+                        <button  onclick="addItem(this,'Leather and suede Cleaning', 999)">Add Item (+)</button>
+                    </div>
+                    <div class="service-item">
+                        <span>👗 Wedding dress Cleaning<b>:  ₹2800.00</b></span>
+                        <button  onclick="addItem(this,'Wedding dress Cleaning', 2800)">Add Item (+)</button>
+                    </div>
+                    <hr>
+                    <div class="short-line">
+                        <span><ion-icon name="alert-circle-outline"></ion-icon></span>
+                        <a href="#" style="margin-left: 5px;">Add the items to the cart and book now</a>
+                    </div>
+                </div>
+                <div class="cart">
+                    <div class="cart-top">
+                        <div class="cart1">
+                            <div class="cart-title">
+                          <h4 >Added Items</h4>
+                        </div>
+                        <div class="small-nav">
+                          
+                          <div class="hi">Service Name</div>
+                          <div class="hi">Price</div>
+                        </div>
+                        <div  id="cart-items" ></div>
+                        </div>
+                        <div class="empty-cart" id="empty-cart">
+                            <div class="empty-icon"><ion-icon name="information-circle-outline"></ion-icon></div>
+                            <h4>No Items Added</h4>
+                            <p>Add items to the cart from the service bar</p>
+                        </div>
+                        <div class="total">
+                          Total Amount : <span id="totalAmount">₹ 0.00</span>
+                        </div>
+                    </div>
+                    <div class="cart-bottom">
+                            <h4>Book Now</h4>
+                            <div class="form">
+                                <div class="flex1">
+                                    <label for="name">Full Name:</label><br>
+                                    <input type="text" id="name" required>
+                                </div>
+                                
+                                <span class="flex">
+                                    <label for="email">Email Id:</label><br>
+                                    <input type="email" id="email" required>
+                                    <label for="phone">Phone No:</label><br>
+                                    <input type="tel" id="phone" required >
+                                </span>
+                                <div id="hmm" style="cursor: pointer " class="button" onclick="sendEmail()">Book Now</div>
+                                <p id="confirmationMessage" style="margin:10px ; color: aqua;"></p>
+                                <p><span><ion-icon name="alert-circle-outline"></ion-icon></span> Add the items to the cart to book</p>
+                            </div>
+
+                          
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="newsletter">
+            <div class="grid1">
+                <div class="premium">
+                    <ion-icon name="diamond-outline"></ion-icon>
+                    <h3>Premium Services</h3>
+                    <p>Elevate your wardrobe with our meticulous dry cleaning, ensuring garments look and feel as good as new</p>
+                </div>
+                <div class="quick">
+                    <ion-icon name="call-outline"></ion-icon>
+                    <h3>Quick Support</h3>
+                    <p>We're committed to providing prompt solutions to ensure your experience is smooth and worry-free</p>
+                </div>
+                <div class="hassle">
+                    <ion-icon name="bag-check-outline"></ion-icon>
+                    <h3>Hassle free delivery</h3>
+                    <p>Enjoy seamless service with our convenient pickup and delivery options, tailored to your schedule</p>
+                </div>
+                <div class="affor">
+                    <ion-icon name="cash-outline"></ion-icon>
+                    <h3>Affordable Price</h3>
+                    <p>Experience exceptional care without breaking the bank-our affordable prices make laundry day stress-free</p>
+                </div>
+            </div>
+            <div class="grid2">
+                <div class="sub">
+                    <h1>Subscribe to our Newsletter</h1>
+                </div>
+                <div class="sub">
+                    <input type="text" placeholder="Full Name">
+                    <button type="button">Subscribe</button>
+                </div>
+                <div class="sub">
+                    <input type="email" placeholder="Email">
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div class="grid1">
+                <div class="links">
+                    <div class="logo5">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjoIZB31-Yxzhqy7xekP5JFGFa7-7mrt5rxg&s" alt="">
+                    </div>
+                    <h4>About Us</h4>
+                    <p>Fast, affordable, and eco-friendly laundry services.</p>
+                </div>
+                <div class="links">
+                    <h3>Important Links</h3>
+                    <p><a href="https://thelaundrywalas.com/about-us/">About Us</a></p>
+                    <p><a href="https://www.termsfeed.com/blog/faq-terms-agreements-businesses/">Contact us</a></p>
+                    <p><a href="#">Privacy Policy</a></p>
+                    <p><a href="#">Terms of Use </a></p>
+                    <p><a href="#">Refund Policy</a></p>
+                </div>
+                <div class="links">
+                    <h3>Contact </h3>
+                    <p>mail@site.com</p>
+                    <p>+91 9893123456</p>
+                </div>
+                <div class="links">
+                    <h3>Follow Us</h3>
+                    <ion-icon class="fb" name="logo-facebook"></ion-icon>
+                    <ion-icon class="ins" name="logo-instagram"></ion-icon>
+                    <ion-icon class="tw" name="logo-twitter"></ion-icon>
+                    <ion-icon class="g" name="logo-google"></ion-icon>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
